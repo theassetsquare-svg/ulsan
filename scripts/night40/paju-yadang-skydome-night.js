@@ -14,7 +14,7 @@ module.exports = {
   noRail: null,
   age: null,
   contact: null,
-  title: '파주야당스카이돔나이트, 역에서 3분 밤이 열린다',
+  title: '파주야당스카이돔나이트 서울까지 안 나가도 되는 밤',
   description: '야당역 2번 출구에서 백팔십 초, 파주야당스카이돔나이트입니다. 서울로 나가지 않는 신도시의 밤을 계절별로 그려 봤습니다.',
   ogAlt: '파주야당스카이돔나이트 소개 카드 — 광고문의 카카오톡 besta12',
   ogNameLines: ['파주야당', '스카이돔나이트'],
