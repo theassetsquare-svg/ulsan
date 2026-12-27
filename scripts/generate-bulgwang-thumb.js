@@ -45,9 +45,9 @@ const sharp = require('sharp');
 const SIZE = 1200;
 const DOMAIN = 'a.nolcool.com';
 const VENUE = '불광동호박나이트';
-const NICK = '손흥민';
+const NICK = '광고문의';
 const ROLE = '예약 담당';
-const PHONE = '010-2221-1937';
+const PHONE = '카톡 besta12';
 const LABEL = '은평구 불광동 나이트 안내';
 const FONT = 'Noto Sans KR';
 

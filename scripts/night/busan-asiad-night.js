@@ -8,7 +8,7 @@ module.exports = {
   nameB: '부산 아시아드나이트',
   nameC: '동래구 나이트클럽',
   group: 'A',
-  contact: { person: '새우깡', tel: '010-3614-1056', raw: '01036141056', intl: '+82-10-3614-1056' },
+  contact: null,
 
   hue: 228,
   angleNo: 9,

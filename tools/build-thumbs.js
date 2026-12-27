@@ -9,10 +9,10 @@ function walk(d,out=[]){for(const e of fs.readdirSync(d,{withFileTypes:true})){i
 const AD={
  '울산챔피언나이트':{nick: null,phone: null},
  '창원룰루랄라나이트':{nick:'미제휴',phone:'연락처 삭제(미제휴)'},
- '불광동호박나이트':{nick:'손흥민',phone:'010-2221-1937'},
+ '불광동호박나이트':{nick:'광고문의',phone:'카톡 besta12'},
  '청담나이트':{nick:'펩시맨',phone:'010-5655-4866'},
  '답십리미라클나이트':{nick: null,phone: null},
- '부산아시아드나이트':{nick:'새우깡',phone:'010-3614-1056'},
+ '부산아시아드나이트':{nick:'광고문의',phone:'카톡 besta12'},
  '대전세븐나이트':{nick:'영탁',phone:'010-7770-0869'},
  '성남샴푸나이트':{nick:'이쁜이',phone:'010-3432-4758'},
  '파주야당스카이돔나이트':{nick:'딸기',phone:'010-3447-0963'},

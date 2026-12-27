@@ -7,15 +7,15 @@ const fs = require('fs');
 const path = require('path');
 const { ORDER, REGION_ORDER, SITE } = require('./build-night40.js');
 
-const ADV = { '카카오톡 besta12': '담당자', '연락처 삭제(미제휴)': '미제휴', '01022211937': '손흥민' };
+const ADV = { '카카오톡 besta12': '담당자', '연락처 삭제(미제휴)': '미제휴' };
 const PHONE_PAGES = {
   '/': '카카오톡 besta12',
   '/club/ulsan-champion-night-29/': '카카오톡 besta12',
   '/club/changwon-lululala-night-29/': '연락처 삭제(미제휴)',
-  '/club/bulgwang-hobak-night-29/': '01022211937',
+  '/club/bulgwang-hobak-night-29/': '카카오톡 besta12',
   '/area/ulsan-night-8/': '카카오톡 besta12',
   '/area/changwon-night/': '연락처 삭제(미제휴)',
-  '/area/eunpyeong-night-11/': '01022211937'
+  '/area/eunpyeong-night-11/': '카카오톡 besta12'
 };
 
 function get(url) {

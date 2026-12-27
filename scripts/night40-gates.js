@@ -196,7 +196,7 @@ function extraChecks() {
       const allowed = new Set();
       if (k === 'night/ulsan-champion-night' | k === 'home') { allowed.add('카카오톡 besta12'); allowed.add('카카오톡 besta12'); allowed.add('카카오톡 besta12'); }
       if (k === 'night/changwon-lululala-night') { allowed.add('연락처 삭제(미제휴)'); allowed.add('연락처 삭제(미제휴)'); allowed.add('연락처 삭제(미제휴)'); }
-      if (k === 'night/bulgwang-hobak-night') { allowed.add('010-2221-1937'); allowed.add('01022211937'); allowed.add('+82-10-2221-1937'); }
+      if (k === 'night/bulgwang-hobak-night') { allowed.add('카톡 besta12'); }
       const found = [...new Set((p.src.match(phoneRe) || []))];
       found.forEach((f) => {
         const norm = f.replace(/[\s.]/g, '');
@@ -249,14 +249,13 @@ function extraChecks() {
     /* 광고주 소유 자산 화이트리스트.
        루트 사이트(index/story-1/atmosphere-1/first-1/access-1/review-1/faq-1/contact-1/policy-1/webmanifest)는
        울산챔피언나이트 본 랜딩 사이트이므로 담당자 번호 허용.
-       bulgwang.html·rss.xml의 불광동호박 항목은 해당 광고주 자산이므로 손흥민 번호 허용. */
+       bulgwang.html·rss.xml의 불광동호박 항목은 해당 광고주 자산이므로 광고문의 번호 허용. */
     const ULSAN_OWN = ['index.html', 'story.html', 'atmosphere.html', 'first-visit.html', 'access.html',
       'review.html', 'faq.html', 'contact.html', 'legal/index.html', 'site.webmanifest',
       'night/ulsan-champion-night/index.html'];
     const OWNER = {
       '카카오톡 besta12': ULSAN_OWN,
       '연락처 삭제(미제휴)': ['night/changwon-lululala-night/index.html'],
-      '010-2221-1937': ['night/bulgwang-hobak-night/index.html', 'bulgwang.html', 'rss.xml']
     };
     const SKIP_DIR = new Set(['node_modules', '.git', 'scripts', 'docs', 'skills', 'tools', 'og']);
     const files = [];

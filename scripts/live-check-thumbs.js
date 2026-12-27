@@ -20,7 +20,7 @@ function get(url){return new Promise(r=>{https.get(url,res=>{let d='';res.on('da
   ['/club/cheongdam-night-29/',['010-5655-4866','펩시맨','/og/cheongdam-1.png']],
   ['/club/ulsan-champion-night-29/',['카카오톡 besta12','담당자']],
   ['/club/changwon-lululala-night-29/',['연락처 삭제(미제휴)','미제휴']],
-  ['/club/bulgwang-hobak-night-29/',['010-2221-1937','손흥민']],
+  ['/club/bulgwang-hobak-night-29/',['카톡 besta12','광고문의']],
   ['/area/ulsan-night-8/',['삼산동 터미널 구역']],
   ['/faq-13/',['울산챔피언나이트']],
   ['/night-13/',['전국 나이트']],
