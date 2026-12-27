@@ -6,8 +6,8 @@ module.exports = {
   name: '대전세븐나이트',
   nameB: '대전 세븐나이트',
   nameC: '유천동 나이트클럽',
-  group: 'A',
-  contact: { person: '영탁', tel: '010-7770-0869', raw: '01077700869', intl: '+82-10-7770-0869' },
+  group: 'B',
+  contact: null,
 
   hue: 40,
   angleNo: 12,
